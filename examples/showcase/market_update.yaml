@@ -1,0 +1,46 @@
+title: Cloud Cost Market Update
+theme: executive
+author: yamldeck showcase
+slides:
+  - layout: cover
+    kicker: Market update
+    title: Cloud Cost Market Update
+    subtitle: Buyers want optimization, but they are rejecting tools that add more operational burden.
+
+  - layout: statement
+    title: Cost pressure is now an operating workflow, not a finance cleanup exercise.
+    body: Teams need spend context inside engineering decisions before waste becomes a monthly variance discussion.
+    emphasis: The winning products reduce coordination load.
+
+  - layout: chart
+    title: Optimization interest is rising faster than tooling adoption
+    chart:
+      type: bar
+      categories: [2023, 2024, 2025, 2026]
+      series:
+        Buyer interest: [42, 58, 71, 83]
+        Tool adoption: [18, 24, 35, 47]
+    note: Interest index and adoption index are illustrative for workflow testing.
+
+  - layout: table
+    title: Buyer objections to watch
+    columns: [Objection, Meaning, Product response]
+    rows:
+      - [Too noisy, Teams ignore alerts, Rank by owner and savings confidence]
+      - [Too late, Finance sees issues after spend lands, Push insight into PR and deploy flow]
+      - [Too generic, Recommendations lack context, Learn service criticality and constraints]
+
+  - layout: comparison
+    title: Product positioning
+    left:
+      title: Weak message
+      bullets:
+        - Another dashboard for spend
+        - More alerts for engineers
+        - Savings claims without workflow
+    right:
+      title: Strong message
+      bullets:
+        - Cost guidance in delivery flow
+        - Fewer meetings to make decisions
+        - Ownership clarity for every action

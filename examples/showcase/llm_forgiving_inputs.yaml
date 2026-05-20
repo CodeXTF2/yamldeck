@@ -1,0 +1,40 @@
+title: LLM Forgiving Inputs Demo
+theme: executive
+author: yamldeck showcase
+slides:
+  - layout: cover
+    title: LLM Forgiving Inputs Demo
+    subtitle: Common small-model YAML shapes should validate and render.
+
+  - layout: chart
+    title: Burnout indicators
+    chart_type: bar
+    categories:
+      - Exhausted
+      - Too many meetings
+      - Lack focus time
+      - Feel isolated
+      - Unclear priorities
+    series:
+      - name: Percent Reporting Yes
+        data: [64, 58, 71, 39, 44]
+    note: This uses flat chart keys and array-style series.
+
+  - layout: metric_row
+    title: Five pilot success metrics
+    metrics:
+      - label: Burnout
+        value: -20%
+        note: Pulse survey
+      - label: Meetings
+        value: -15%
+        note: Calendar load
+      - label: Engagement
+        value: +8
+        note: eNPS points
+      - label: Sick days
+        value: -10%
+        note: Absence trend
+      - label: Retention
+        value: +5%
+        note: High performers

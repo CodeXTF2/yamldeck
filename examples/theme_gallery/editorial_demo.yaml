@@ -1,0 +1,33 @@
+title: City Food Guide
+theme: editorial
+author: yamldeck theme gallery
+slides:
+  - layout: cover
+    kicker: Weekend issue
+    title: City Food Guide
+    subtitle: Five signals that a neighborhood restaurant is worth the line.
+  - layout: section
+    title: The read is simple
+    body: Great local spots usually reveal themselves before the first bite.
+  - layout: bullets
+    title: What to look for
+    bullets:
+      - The menu is short because the kitchen knows its lane.
+      - Regulars talk to staff like neighbors.
+      - Specials sound seasonal, not random.
+      - The best dish is not always the most photographed.
+      - Service feels paced, not scripted.
+  - layout: comparison
+    title: Two kinds of buzz
+    left:
+      title: Durable buzz
+      bullets:
+        - Repeat local traffic
+        - Clear house specialty
+        - Staff can explain the menu
+    right:
+      title: Fragile buzz
+      bullets:
+        - One viral dish
+        - Long wait, low return rate
+        - Decor louder than food

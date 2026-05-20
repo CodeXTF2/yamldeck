@@ -1,0 +1,49 @@
+title: Photosynthesis Mini Lesson
+theme: clean
+author: yamldeck showcase
+slides:
+  - layout: cover
+    kicker: Biology
+    title: Photosynthesis Mini Lesson
+    subtitle: How plants turn light, water, and carbon dioxide into stored energy.
+
+  - layout: section
+    title: Start with the big idea
+    body: Plants are not just taking in food. They are making sugar using energy from light.
+
+  - layout: comparison
+    title: Inputs and outputs
+    left:
+      title: Inputs
+      bullets:
+        - Sunlight provides energy
+        - Water enters through roots
+        - Carbon dioxide enters leaves
+    right:
+      title: Outputs
+      bullets:
+        - Glucose stores energy
+        - Oxygen leaves the plant
+        - Water vapor may exit leaves
+
+  - layout: bullets
+    title: What chlorophyll does
+    bullets:
+      - Captures energy from light
+      - Gives leaves their green color
+      - Works inside chloroplasts
+      - Starts the energy conversion process
+
+  - layout: chart
+    title: More light increases oxygen production at first
+    chart:
+      type: line
+      categories: [Low, Medium, Bright, Very bright]
+      series:
+        Oxygen output: [20, 48, 72, 74]
+    note: The curve flattens when another factor becomes the limit.
+
+  - layout: statement
+    title: Exit ticket
+    body: Explain why a plant kept in darkness cannot keep making glucose for long.
+    emphasis: Use the words light, energy, and glucose.

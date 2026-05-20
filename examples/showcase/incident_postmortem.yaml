@@ -1,0 +1,52 @@
+title: Checkout Incident Postmortem
+theme: clean
+author: yamldeck showcase
+slides:
+  - layout: cover
+    kicker: Incident review
+    title: Checkout Incident Postmortem
+    subtitle: Timeline, impact, root cause, and recovery actions.
+
+  - layout: metric_row
+    title: Customer impact summary
+    metrics:
+      - label: Duration
+        value: 47m
+        note: 14:08-14:55 UTC
+      - label: Failed checkouts
+        value: 8.2k
+        note: Payment authorization timeout
+      - label: Revenue at risk
+        value: $312k
+        note: Gross order value
+      - label: Support contacts
+        value: 428
+        note: Mostly duplicate payment concerns
+
+  - layout: timeline
+    title: Incident timeline
+    events:
+      - date: 14:08
+        label: Error rate crosses alert threshold
+      - date: 14:16
+        label: Payments team joins bridge
+      - date: 14:29
+        label: Bad config rollback starts
+      - date: 14:41
+        label: Auth success rate recovers
+      - date: 14:55
+        label: Incident closed
+
+  - layout: statement
+    title: A config change bypassed the payment provider fallback path.
+    body: The release passed service-level checks but did not exercise the degraded-provider path, so a timeout edge case became customer visible.
+    emphasis: The missing test was behavioral, not syntactic.
+
+  - layout: table
+    title: Follow-up actions
+    columns: [Action, Owner, Due]
+    rows:
+      - [Fallback-path integration test, Payments, Friday]
+      - [Config rollout guardrail, Platform, Next sprint]
+      - [Checkout synthetic monitor, SRE, Monday]
+      - [Support refund macro, CX, Complete]

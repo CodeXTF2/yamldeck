@@ -1,0 +1,18 @@
+title: Editorial Custom Layout Demo
+theme: editorial
+author: yamldeck theme gallery
+slides:
+  - layout: cover
+    kicker: Custom layout
+    title: Editorial Custom Layout Demo
+    subtitle: This deck uses the editorial theme's custom quote layout.
+  - layout: quote
+    quote: The best slide format is the one that makes the audience stop reading and start understanding.
+    attribution: Deckgen editorial theme
+    note: Custom layouts are theme-specific. They are valid only when the selected theme implements them.
+  - layout: bullets
+    title: Why this matters
+    bullets:
+      - Core layouts keep agents portable.
+      - Custom layouts let themes add stronger subject-specific forms.
+      - Validation checks that the selected theme can render the layout.

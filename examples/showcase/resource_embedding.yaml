@@ -1,0 +1,22 @@
+title: Resource Embedding Demo
+theme: clean
+author: yamldeck showcase
+resources:
+  deck_photo: ../assets/deck-sample.png
+slides:
+  - layout: cover
+    kicker: Resources
+    title: Resource Embedding Demo
+    subtitle: Images can come from deck resources, theme resources, or direct paths.
+
+  - layout: image
+    title: Deck resource image
+    image: deck_photo
+    caption: This image is declared in the YAML resources block.
+    note: The CLI resolves the path and embeds the image bytes into the PPTX.
+
+  - layout: image
+    title: Theme resource image
+    image: sample_image
+    caption: This image is declared by the clean theme.
+    note: Theme resources resolve relative to the theme module and are embedded too.

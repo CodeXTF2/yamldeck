@@ -1,0 +1,61 @@
+title: Overflow Pagination Demo
+theme: clean
+author: yamldeck showcase
+slides:
+  - layout: cover
+    kicker: Core engine
+    title: Overflow Pagination Demo
+    subtitle: One YAML slide can contain more items than one rendered slide can safely hold.
+
+  - layout: metric_row
+    title: Six financial metrics
+    metrics:
+      - label: Revenue
+        value: $12.4M
+        note: +18% YoY
+      - label: Gross margin
+        value: 64%
+        note: +3 pts
+      - label: CAC
+        value: $410
+        note: Down 9%
+      - label: NRR
+        value: 118%
+        note: Expansion-led
+      - label: Burn
+        value: $620k
+        note: Monthly average
+      - label: Runway
+        value: 19m
+        note: At current plan
+
+  - layout: bullets
+    title: Twelve operating observations
+    bullets:
+      - Enterprise demand improved in the final month.
+      - Mid-market churn stayed concentrated in older cohorts.
+      - Support volume rose after the billing migration.
+      - Trial activation improved with guided onboarding.
+      - Discounting remains above the target band.
+      - Partner-sourced pipeline is still inconsistent.
+      - Product-led expansion is strongest in analytics accounts.
+      - Procurement cycles remain the largest forecast risk.
+      - The new packaging page lifted demo requests.
+      - Sales engineering coverage is becoming a bottleneck.
+      - Renewal playbooks need clearer executive ownership.
+      - Next quarter should focus on conversion quality.
+
+  - layout: table
+    title: Ten action owners
+    columns: [Workstream, Owner, Due]
+    rows:
+      - [Forecast reset, Sales, Week 1]
+      - [Billing migration fixes, Engineering, Week 1]
+      - [Renewal playbook, CS, Week 2]
+      - [Discount guardrails, Finance, Week 2]
+      - [Demo routing, Growth, Week 3]
+      - [Procurement desk, Legal, Week 3]
+      - [Partner enablement, Channels, Week 4]
+      - [Sales engineer hiring, Revenue, Week 4]
+      - [Expansion campaign, Product, Week 5]
+      - [Board update, CEO, Week 5]

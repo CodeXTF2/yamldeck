@@ -1,0 +1,22 @@
+title: Table Object Rows Demo
+theme: clean
+author: yamldeck showcase
+slides:
+  - layout: cover
+    kicker: Regression
+    title: Table Object Rows Demo
+    subtitle: Table rows may be arrays or objects keyed by column names.
+
+  - layout: table
+    title: Object row table
+    columns: [Workstream, Owner, Due]
+    rows:
+      - Workstream: Forecast reset
+        Owner: Sales
+        Due: Week 1
+      - Workstream: Billing migration fixes
+        Owner: Engineering
+        Due: Week 1
+      - Workstream: Renewal playbook
+        Owner: CS
+        Due: Week 2

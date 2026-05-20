@@ -1,0 +1,22 @@
+{
+  "name": "yamldeck",
+  "version": "0.1.0",
+  "description": "Local-first YAML to editable PowerPoint decks for small LLM agents.",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "yamldeck": "./js/cli.mjs"
+  },
+  "scripts": {
+    "build:showcase": "node js/cli.mjs build examples/showcase/startup_pitch.yaml -o examples/showcase/outputs/startup_pitch.pptx && node js/cli.mjs build examples/showcase/incident_postmortem.yaml -o examples/showcase/outputs/incident_postmortem.pptx && node js/cli.mjs build examples/showcase/classroom_lesson.yaml -o examples/showcase/outputs/classroom_lesson.pptx && node js/cli.mjs build examples/showcase/community_event.yaml -o examples/showcase/outputs/community_event.pptx && node js/cli.mjs build examples/showcase/market_update.yaml -o examples/showcase/outputs/market_update.pptx && node js/cli.mjs build examples/showcase/overflow_pagination.yaml -o examples/showcase/outputs/overflow_pagination.pptx && node js/cli.mjs build examples/showcase/resource_embedding.yaml -o examples/showcase/outputs/resource_embedding.pptx && node js/cli.mjs build examples/showcase/table_object_rows.yaml -o examples/showcase/outputs/table_object_rows.pptx && node js/cli.mjs build examples/showcase/llm_forgiving_inputs.yaml -o examples/showcase/outputs/llm_forgiving_inputs.pptx",
+    "build:themes": "node js/cli.mjs build examples/theme_gallery/midnight_demo.yaml -o examples/theme_gallery/outputs/midnight_demo.pptx && node js/cli.mjs build examples/theme_gallery/minimal_demo.yaml -o examples/theme_gallery/outputs/minimal_demo.pptx && node js/cli.mjs build examples/theme_gallery/forest_demo.yaml -o examples/theme_gallery/outputs/forest_demo.pptx && node js/cli.mjs build examples/theme_gallery/editorial_demo.yaml -o examples/theme_gallery/outputs/editorial_demo.pptx && node js/cli.mjs build examples/theme_gallery/editorial_custom_layout.yaml -o examples/theme_gallery/outputs/editorial_custom_layout.pptx && node js/cli.mjs build examples/theme_gallery/mono_demo.yaml -o examples/theme_gallery/outputs/mono_demo.pptx --theme-dir installed_js_themes",
+    "build:examples": "npm run build:showcase && npm run build:themes",
+    "validate:js": "node js/cli.mjs validate examples/showcase/startup_pitch.yaml",
+    "themes:js": "node js/cli.mjs list-themes",
+    "layouts:js": "node js/cli.mjs list-layouts clean"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0",
+    "yaml": "^2.7.0"
+  }
+}

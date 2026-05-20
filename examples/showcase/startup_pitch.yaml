@@ -1,0 +1,62 @@
+title: AtlasOps Seed Pitch
+theme: executive
+author: yamldeck showcase
+slides:
+  - layout: cover
+    kicker: Seed pitch
+    title: AtlasOps
+    subtitle: AI-assisted field operations for teams that still run on spreadsheets.
+
+  - layout: statement
+    title: Critical field work is still coordinated through fragile manual handoffs.
+    body: Dispatchers, supervisors, and technicians each keep a partial view of the truth, which creates delays, missed updates, and slow escalation.
+    emphasis: The system of record is not the system of action.
+
+  - layout: metric_row
+    title: Why the pain is visible
+    metrics:
+      - label: Manual status checks
+        value: 38%
+        note: Of supervisor time
+      - label: Average delay
+        value: 2.4h
+        note: Between field update and back-office action
+      - label: Rework
+        value: 17%
+        note: Jobs need a second visit
+
+  - layout: comparison
+    title: What changes with AtlasOps
+    left:
+      title: Today
+      bullets:
+        - Updates trapped in calls and messages
+        - Supervisors chase missing context
+        - Escalations depend on memory
+    right:
+      title: With AtlasOps
+      bullets:
+        - Field updates become structured events
+        - Exceptions route to the right owner
+        - Teams get a live operating picture
+
+  - layout: chart
+    title: Expansion grows with technician seats
+    chart:
+      type: line
+      categories: [Pilot, Month 3, Month 6, Month 9]
+      series:
+        Seats: [25, 80, 170, 290]
+    note: Land with one region, expand through operating teams after dispatch workflows stabilize.
+
+  - layout: timeline
+    title: Funding unlocks the next twelve months
+    events:
+      - date: Q1
+        label: Dispatch workflow beta
+      - date: Q2
+        label: Mobile technician app
+      - date: Q3
+        label: Exception routing engine
+      - date: Q4
+        label: Multi-region rollout

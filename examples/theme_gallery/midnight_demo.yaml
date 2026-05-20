@@ -1,0 +1,36 @@
+title: Security Operations Snapshot
+theme: midnight
+author: yamldeck theme gallery
+slides:
+  - layout: cover
+    kicker: SOC brief
+    title: Security Operations Snapshot
+    subtitle: Alert volume, response posture, and the next set of controls.
+  - layout: metric_row
+    title: Current operating picture
+    metrics:
+      - label: Critical alerts
+        value: 17
+        note: Down from 24 last week
+      - label: Mean triage
+        value: 11m
+        note: Improved with routing rules
+      - label: Open incidents
+        value: 3
+        note: One requires legal review
+  - layout: chart
+    title: Alert volume is shifting toward identity events
+    chart:
+      type: bar
+      categories: [Endpoint, Identity, Network, Cloud]
+      series:
+        Last week: [42, 31, 24, 18]
+        This week: [36, 48, 19, 22]
+    note: Identity detections need stronger owner mapping before the next rule expansion.
+  - layout: bullets
+    title: Next controls
+    bullets:
+      - Tighten privileged access review
+      - Route suspicious travel alerts to IAM
+      - Add cloud key rotation exceptions
+      - Review noisy endpoint detections

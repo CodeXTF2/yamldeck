@@ -1,0 +1,21 @@
+title: Installed Theme Demo
+theme: mono
+author: yamldeck poc
+slides:
+  - layout: cover
+    kicker: External theme
+    title: Installed Theme Demo
+    subtitle: This deck uses a theme loaded from an installed theme folder.
+
+  - layout: metric_row
+    title: Same YAML, different theme package
+    metrics:
+      - label: Backend
+        value: Py/JS
+        note: Both can load theme folders
+      - label: Layouts
+        value: 9
+        note: Inherited from base theme
+      - label: Spec
+        value: Tiny
+        note: Agent-facing YAML stays compact

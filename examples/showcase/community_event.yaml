@@ -1,0 +1,62 @@
+title: Neighborhood Clean-Up Day
+theme: playful
+author: yamldeck showcase
+slides:
+  - layout: cover
+    kicker: Saturday plan
+    title: Neighborhood Clean-Up Day
+    subtitle: A simple plan for getting volunteers moving without making the morning feel like work.
+
+  - layout: metric_row
+    title: Volunteer scoreboard
+    metrics:
+      - label: Volunteers
+        value: 36
+        note: Confirmed by Thursday
+      - label: Zones
+        value: 5
+        note: Park, canal, lots, school, plaza
+      - label: Supplies
+        value: 120
+        note: Gloves and bags ready
+      - label: Timebox
+        value: 3h
+        note: Keep it energetic
+
+  - layout: comparison
+    title: Two tracks for the morning
+    left:
+      title: Fast sweep
+      bullets:
+        - Light litter pickup
+        - Good for families
+        - Ends near snack table
+    right:
+      title: Heavy lift
+      bullets:
+        - Bulky item removal
+        - Needs carts and gloves
+        - Led by zone captains
+
+  - layout: timeline
+    title: Run of show
+    events:
+      - date: 8:30
+        label: Check-in and supplies
+      - date: 9:00
+        label: Zone teams leave
+      - date: 10:30
+        label: Bag pickup starts
+      - date: 11:30
+        label: Group photo
+      - date: 12:00
+        label: Snacks and wrap
+
+  - layout: bullets
+    title: Captain checklist
+    bullets:
+      - Count people before leaving base
+      - Keep heavy items separate
+      - Text photos of full bag piles
+      - Send anyone without gloves back
+      - Finish with a quick thank-you

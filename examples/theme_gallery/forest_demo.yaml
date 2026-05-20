@@ -1,0 +1,35 @@
+title: Sustainable Packaging Pilot
+theme: forest
+author: yamldeck theme gallery
+slides:
+  - layout: cover
+    kicker: Pilot readout
+    title: Sustainable Packaging Pilot
+    subtitle: Operational results from the first four markets.
+  - layout: metric_row
+    title: Pilot scorecard
+    metrics:
+      - label: Plastic reduction
+        value: 31%
+        note: Against baseline pack
+      - label: Damage rate
+        value: 1.8%
+        note: Within tolerance
+      - label: Unit cost
+        value: +$0.07
+        note: Falls with volume
+      - label: CSAT
+        value: 4.6
+        note: Positive comments rose
+  - layout: table
+    title: Market results
+    columns: [Market, Adoption, Issue, Next step]
+    rows:
+      - [North, High, Supplier lead time, Add buffer stock]
+      - [West, Medium, Label confusion, Update insert card]
+      - [Central, High, None, Expand categories]
+      - [South, Low, Warehouse training, Repeat enablement]
+  - layout: statement
+    title: The pilot is ready to expand, but only with supplier buffers.
+    body: Customer response is strong and damage is controlled. The main constraint is fulfillment consistency during demand spikes.
+    emphasis: Scale the pack, not the operational exceptions.

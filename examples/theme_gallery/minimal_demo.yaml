@@ -1,0 +1,37 @@
+title: Design System Cleanup
+theme: minimal
+author: yamldeck theme gallery
+slides:
+  - layout: cover
+    kicker: Product design
+    title: Design System Cleanup
+    subtitle: Reduce component drift before the next product surface ships.
+  - layout: statement
+    title: The system is usable, but teams are building around it.
+    body: Most inconsistency comes from missing variants, unclear ownership, and one-off layout decisions in feature code.
+    emphasis: Remove the excuses for local improvisation.
+  - layout: comparison
+    title: Where the cleanup should focus
+    left:
+      title: Component fixes
+      bullets:
+        - Add compact table variants
+        - Normalize empty states
+        - Merge duplicate button states
+    right:
+      title: Operating fixes
+      bullets:
+        - Assign package owners
+        - Require changelog entries
+        - Add review checklist
+  - layout: timeline
+    title: Four-week cleanup pass
+    events:
+      - date: W1
+        label: Audit component drift
+      - date: W2
+        label: Merge duplicates
+      - date: W3
+        label: Update docs
+      - date: W4
+        label: Ship adoption report
